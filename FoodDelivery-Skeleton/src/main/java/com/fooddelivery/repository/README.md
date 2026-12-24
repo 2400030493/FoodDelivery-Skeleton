@@ -1,0 +1,1 @@
+Add Spring Data JPA repository interfaces here.\n

@@ -1,0 +1,1 @@
+Add JPA entity classes here, such as Customer, Restaurant, FoodItem, Cart and Order.\n
